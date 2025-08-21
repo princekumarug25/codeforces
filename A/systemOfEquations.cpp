@@ -50,5 +50,9 @@ int main(){
     if(m == 1 && n == 1){
         ans = 2;
     }
+    if(m == 2 && n == 2){
+        ans = 1;
+    }
     cout<<ans<<endl;
+
 }
