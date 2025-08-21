@@ -47,6 +47,13 @@ int main(){
             }
         }
     }
+    if(diff == 0){
+        int num = sqrt(m);
+        int numsq = m - num;
+        if(numsq%num == 0 && numsq/num == num){
+            ans = 1;
+        }
+    }
     if(m == 1 && n == 1){
         ans = 2;
     }
@@ -56,3 +63,4 @@ int main(){
     cout<<ans<<endl;
 
 }
+
